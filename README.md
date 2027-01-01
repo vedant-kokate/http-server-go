@@ -69,8 +69,8 @@ Everything is in [`app/main.go`](app/main.go).
 
 ## More from me
 
-I've built a [shell in Go](https://github.com/vedant-kokate/codecrafters-shell-go) and a [web application firewall in Python](https://github.com/vedant-kokate/codecrafters-firewall-python) the same way.
+I've built a [shell in Go](https://github.com/vedant-kokate/shell-go) and a [web application firewall in Python](https://github.com/vedant-kokate/firewall-python) the same way.
 
-This repo is also on [GitLab](https://gitlab.com/vedant-kokate/codecrafters-http-server-go) and [Codeberg](https://codeberg.org/vedant-kokate/codecrafters-http-server-go).
+This repo is also on [GitLab](https://gitlab.com/vedant-kokate/http-server-go) and [Codeberg](https://codeberg.org/vedant-kokate/http-server-go).
 
 [![progress-banner](https://backend.codecrafters.io/progress/http-server/83e56dc1-f0b6-4632-948f-4d8b25a93be4)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
