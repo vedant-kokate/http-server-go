@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/http-server/83e56dc1-f0b6-4632-948f-4d8b25a93be4)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # HTTP Server in Go
 
 Hi, I'm [Vedant](https://github.com/vedant-kokate), a backend developer. This is my HTTP/1.1 server, written on top of raw TCP sockets in 177 lines of Go. It uses only the standard library, and it deliberately skips `net/http`: reading requests, choosing a route and writing the response bytes all happen in this repo.
@@ -74,3 +72,5 @@ Everything is in [`app/main.go`](app/main.go).
 I've built a [shell in Go](https://github.com/vedant-kokate/codecrafters-shell-go) and a [web application firewall in Python](https://github.com/vedant-kokate/codecrafters-firewall-python) the same way.
 
 This repo is also on [GitLab](https://gitlab.com/vedant-kokate/codecrafters-http-server-go) and [Codeberg](https://codeberg.org/vedant-kokate/codecrafters-http-server-go).
+
+[![progress-banner](https://backend.codecrafters.io/progress/http-server/83e56dc1-f0b6-4632-948f-4d8b25a93be4)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
